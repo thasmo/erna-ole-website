@@ -12,7 +12,7 @@
 		"build": "astro build",
 		"preview": "astro preview",
 		"deploy": "void deploy --platform cloudflare",
-		"upload": "wrangler versions upload --config dist/client/wrangler.json",
+		"upload": "wrangler preview --config dist/client/wrangler.json",
 		"prepare": "concurrently --group --prefix-colors 'auto' 'pnpm:prepare:*'",
 		"prepare:hooks": "vp config --no-agent",
 		"prepare:astro": "astro sync",
