@@ -199,7 +199,7 @@ importers:
         version: 7.5.5(@types/node@26.6.12)(@typescript-eslint/types@8.74.0)(@volar/typescript@2.4.31(typescript@6.0.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(typescript@6.0.3)(yaml@2.9.1)
       motion:
         specifier: ^15.0.0
-        version: 15.0.3
+        version: 15.0.4
       tone:
         specifier: ^15.1.22
         version: 15.1.22
@@ -5177,8 +5177,8 @@ packages:
     resolution: {integrity: sha512-0iirZp3uVDjVGt9p49aTaqjk84TrglENEDuqfdlZQ1roC9CWlPk6Avf8EEnZNcAqPonwkG35x4n3ww/1THYAeQ==}
     engines: {node: '>= 12.20'}
 
-  framer-motion@15.0.3:
-    resolution: {integrity: sha512-JTZdDOaGU8bSoBSuZfgd6ChDjS69q3ikNblzl0BCzYAT54thl14AO3/l8vzJDZljazP1/Kf7AviquG89TkpJVA==}
+  framer-motion@15.0.4:
+    resolution: {integrity: sha512-jWAu43qqeiIbLh0YRaDYcxr7mLtMb5qRiSOO6ugS4glDviqewonuEekWcvcGNPgp4kJcO9we28LA2aTsrETSFA==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
@@ -5814,14 +5814,14 @@ packages:
   module-replacements@3.5.0:
     resolution: {integrity: sha512-rYIN16WtNwd6oDKs/JbH/8hI1C8cfASTrtkhYELheFhwqr8RgPDWahJY8AxRNcloCMreaLty/ZB3uUZEj5d/nQ==}
 
-  motion-dom@15.0.3:
-    resolution: {integrity: sha512-eqM+FHP/Xs49ZkeDbb6FTUeq/XETWiUgKESk5eMRhPYU2F0rg9plGEjMDw9q6+5GNSHjtl8VeOVJdCfHF5qsRQ==}
+  motion-dom@15.0.4:
+    resolution: {integrity: sha512-X4ujvtQveCD7lxEyiYFHubbv1WNZ+2Pwx6Hw9f5ldkd4rCE73Leute/BpryruTXjYJJRWlBYhDD9If+jziFlZg==}
 
-  motion-utils@15.0.0:
-    resolution: {integrity: sha512-n1UOgSR8ec3XouH9/QG9JCPYgnzzETEAYtbb1CzMHgm2n2hz+udAY30PzyecDOsSBd8Mh7ZdOq3VwyqQieAnFg==}
+  motion-utils@15.0.4:
+    resolution: {integrity: sha512-7yOerg8Y64CwhdN1Fke7QwLL2FUPDVWrLZuUKzMIqXet/+5fkV7fBi4w7mwpV1F9AwsMgc3cOfjrGncTV9D6vA==}
 
-  motion@15.0.3:
-    resolution: {integrity: sha512-TNEN/ALprlMM/uhPSZyTnf3volbuE383YZ2U54Vs46KMahPt6nUu6uE5/d/S3IkGgkFiF4Eo/x4bbgjP/8JBgQ==}
+  motion@15.0.4:
+    resolution: {integrity: sha512-Kj0yA6tfkgPfTYcufHU3w+O5a1YYlvtVZkhCsMH2wIs/5Pe1xh8gKbmNFbqEPmWGOscX/btk1edrjbYAUbsr8w==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
@@ -11580,10 +11580,10 @@ snapshots:
       node-domexception: 1.0.0
       web-streams-polyfill: 4.0.0-beta.3
 
-  framer-motion@15.0.3:
+  framer-motion@15.0.4:
     dependencies:
-      motion-dom: 15.0.3
-      motion-utils: 15.0.0
+      motion-dom: 15.0.4
+      motion-utils: 15.0.4
 
   fsevents@2.3.3:
     optional: true
@@ -12380,15 +12380,15 @@ snapshots:
 
   module-replacements@3.5.0: {}
 
-  motion-dom@15.0.3:
+  motion-dom@15.0.4:
     dependencies:
-      motion-utils: 15.0.0
+      motion-utils: 15.0.4
 
-  motion-utils@15.0.0: {}
+  motion-utils@15.0.4: {}
 
-  motion@15.0.3:
+  motion@15.0.4:
     dependencies:
-      framer-motion: 15.0.3
+      framer-motion: 15.0.4
 
   mri@1.2.0: {}
 
