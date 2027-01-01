@@ -18,3 +18,4 @@ harmonicity
 fatsawtooth
 voidzero
 tsrs
+tinypool
